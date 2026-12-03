@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About the Designer — PICO</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900;1000&family=Noto+Sans+JP:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+    .brand-hero-logo {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    display: block;
+    margin: 20px 0 24px;
+    object-fit: contain;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fffefa;
+    color: #0E3E37;
+    font-family: 'Nunito', 'Noto Sans JP', sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Navigation */
+
+.designer-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 6%;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.nav-logo {
+    width: 115px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.language-btn {
+    background: white;
+    border: 1px solid #dce5d8;
+    border-radius: 50px;
+    padding: 12px 18px;
+    font: inherit;
+    cursor: pointer;
+    color: #0E3E37;
+}
+
+.back-btn {
+    padding: 14px 25px;
+    background: #18B76B;
+    color: white;
+    font-weight: 800;
+    border-radius: 50px;
+    transition: .3s;
+}
+
+.back-btn:hover {
+    background: #0E9955;
+    transform: translateY(-3px);
+}
+
+/* Main layout */
+
+.designer-page {
+    min-height: calc(100vh - 100px);
+    display: grid;
+    grid-template-columns: .7fr 1.3fr;
+    align-items: center;
+    gap: 55px;
+    padding: 60px 6% 100px;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at bottom left,
+        #fff1b9 0%, transparent 40%),
+        radial-gradient(ellipse at top right,
+        #fce8ed 0%, transparent 35%),
+        #fffefa;
+}
+
+/* Left side */
+
+.brand-intro {
+    position: relative;
+    z-index: 2;
+    animation: appear .8s ease both;
+}
+
+.brand-eyebrow {
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: #35954A;
+}
+
+.brand-title {
+    font-size: clamp(85px, 10vw, 160px);
+    font-weight: 1000;
+    letter-spacing: -8px;
+    line-height: 1;
+    margin: 20px 0;
+}
+
+.brand-intro h2 {
+    font-size: clamp(24px, 2.4vw, 36px);
+    line-height: 1.3;
+    font-weight: 900;
+    margin: 20px 0;
+}
+
+.brand-intro p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #718078;
+    max-width: 380px;
+}
+
+.brand-friends {
+    width: 100%;
+    max-width: 460px;
+    margin-top: 35px;
+    object-fit: contain;
+    animation: floatFriends 5s ease-in-out infinite;
+}
+
+/* Right side card */
+
+.profile-card {
+    position: relative;
+    z-index: 2;
+    padding: 45px;
+    background: rgba(255,255,255,.88);
+    border: 1px solid #f0e8df;
+    border-radius: 48px;
+    box-shadow: 0 25px 70px rgba(70,55,30,.06);
+    animation: appear 1s ease .15s both;
+}
+
+.card-heading {
+    font-size: clamp(28px, 3vw, 43px);
+    font-weight: 1000;
+    margin: 0 0 40px;
+    letter-spacing: -1.5px;
+}
+
+.card-heading span {
+    position: relative;
+}
+
+.card-heading span::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: #FDC802;
+    border-radius: 100%;
+    transform: rotate(-2deg);
+}
+
+/* Portrait and biography */
+
+.profile-main {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.portrait-wrap {
+    position: relative;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #FADCE6;
+}
+
+.portrait {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.portrait-pico {
+    position: absolute;
+    right: -10px;
+    bottom: -8px;
+    width: 34%;
+    animation: floatFriends 4s ease-in-out infinite;
+}
+
+.profile-name {
+    font-size: clamp(30px, 3vw, 46px);
+    font-weight: 1000;
+    line-height: 1.1;
+    margin: 0 0 10px;
+    letter-spacing: -1px;
+}
+
+.profile-role {
+    font-size: 19px;
+    font-weight: 800;
+    color: #35954A;
+}
+
+.profile-school {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #829087;
+    margin-top: 8px;
+}
+
+.green-line {
+    width: 45px;
+    height: 5px;
+    border-radius: 10px;
+    background: #20BE73;
+    margin: 18px 0;
+}
+
+.profile-description {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #556C61;
+}
+
+/* Skill categories */
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 40px;
+}
+
+.skill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 110px;
+    padding: 14px 8px;
+    border-radius: 24px;
+    font-size: 13px;
+    font-weight: 900;
+    text-align: center;
+    transition: .35s;
+}
+
+.skill:hover {
+    transform: translateY(-8px);
+}
+
+.skill img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.skill-green {
+    background: #E4F2D9;
+}
+
+.skill-purple {
+    background: #EDE2F8;
+}
+
+.skill-yellow {
+    background: #FFF1C7;
+}
+
+.skill-blue {
+    background: #E0F1FC;
+}
+
+/* Contact */
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    border-top: 1px solid #e2e9df;
+    margin-top: 35px;
+    padding-top: 25px;
+}
+
+.contact-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: .3s;
+}
+
+.contact-link:hover {
+    transform: translateY(-3px);
+    color: #18B76B;
+}
+
+.contact-link svg {
+    width: 27px;
+    height: 27px;
+}
+
+.contact-label {
+    font-size: 14px;
+    font-weight: 900;
+}
+
+.contact-account {
+    font-size: 13px;
+    color: #829087;
+}
+
+/* Decorative background */
+
+.hill {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.hill-pink {
+    width: 450px;
+    height: 250px;
+    left: -150px;
+    bottom: -180px;
+    background: #F9CADB;
+}
+
+.hill-green {
+    width: 650px;
+    height: 300px;
+    left: 20%;
+    bottom: -250px;
+    background: #D8EBC3;
+}
+
+.hill-blue {
+    width: 500px;
+    height: 260px;
+    right: -80px;
+    bottom: -200px;
+    background: #D3EAFB;
+}
+
+.sparkle {
+    position: absolute;
+    color: #FDC802;
+    font-size: 45px;
+    font-weight: 900;
+    top: 20px;
+    right: 35px;
+    animation: floatFriends 3s ease-in-out infinite;
+}
+
+/* Animation */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floatFriends {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* Language */
+
+html[lang="en"] .jp {
+    display: none !important;
+}
+
+html[lang="ja"] .en {
+    display: none !important;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+
+    .designer-page {
+        grid-template-columns: 1fr;
+        padding: 40px 6% 70px;
+    }
+
+    .brand-intro {
+        text-align: center;
+    }
+
+    .brand-intro p {
+        margin: auto;
+    }
+
+    .brand-friends {
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .profile-card {
+        padding: 25px;
+        border-radius: 30px;
+    }
+
+    .profile-main {
+        grid-template-columns: 1fr;
+    }
+
+    .portrait-wrap {
+        max-width: 230px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .skills {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-right {
+        gap: 8px;
+    }
+
+    .nav-logo {
+        width: 80px;
+    }
+
+    .back-btn {
+        font-size: 12px;
+        padding: 12px 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+/* Skill Icons — Size Adjustment */
+
+.skills .skill img {
+    width: 64px !important;
+    height: 64px !important;
+    object-fit: contain;
+    transform-origin: center;
+}
+
+.skills .skill-green img {
+    transform: scale(1.15);
+}
+
+.skills .skill-purple img {
+    transform: scale(0.85);
+}
+
+.skills .skill-yellow img {
+    transform: scale(1.10);
+}
+
+.skills .skill-blue img {
+    transform: scale(1.40);
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav class="designer-nav">
+
+    <a href="index.html">
+        <img class="nav-logo"
+             src="images/pico-logo.png"
+             alt="PICO">
+    </a>
+
+    <div class="nav-right">
+
+        <button class="language-btn"
+                id="language-btn"
+                onclick="switchLanguage()">
+            🌐 EN
+        </button>
+
+        <a class="back-btn" href="index.html">
+            <span class="en">← Back to PICO</span>
+            <span class="jp">← PICOに戻る</span>
+        </a>
+
+    </div>
+
+</nav>
+
+<!-- Main page -->
+
+<main class="designer-page">
+
+    <div class="hill hill-pink"></div>
+    <div class="hill hill-green"></div>
+    <div class="hill hill-blue"></div>
+
+    <!-- Left side -->
+
+    <section class="brand-intro">
+
+        <div class="brand-eyebrow">
+            <span class="en">MEET THE CREATOR</span>
+            <span class="jp">クリエイター紹介</span>
+        </div>
+
+        <img class="brand-hero-logo" src="images/pico-logo.png" alt="PICO Logo">
+
+        <h2 class="en">
+            Small ideas.<br>
+            Meaningful experiences.
+        </h2>
+
+        <h2 class="jp">
+            小さなアイデア。<br>
+            心に残る体験。
+        </h2>
+
+        <p class="en">
+            A playful design project bringing children
+            closer to nature, imagination, and
+            real-world friendships.
+        </p>
+
+        <p class="jp">
+            子どもたちと自然、想像力、
+            そして現実の世界での友情をつなぐ、
+            遊び心あふれるデザインプロジェクト。
+        </p>
+
+        <img class="brand-friends"
+             src="images/designer-friends.png"
+             alt="PICO Friends">
+
+    </section>
+
+    <!-- Right side -->
+
+    <section class="profile-card">
+
+        <div class="sparkle" aria-hidden="true">✦</div>
+
+        <h2 class="card-heading">
+            <span class="en">About the Designer</span>
+            <span class="jp">デザイナー紹介</span>
+        </h2>
+
+        <div class="profile-main">
+
+            <div class="portrait-wrap">
+
+                <img class="portrait"
+                     src="images/designer-portrait.png"
+                     alt="Gloria Gao">
+
+                <img class="portrait-pico"
+                     src="images/character-green.png"
+                     alt="">
+
+            </div>
+
+            <div class="profile-info">
+
+                <h2 class="profile-name">Gloria Gao</h2>
+
+                <div class="profile-role">
+                    <span class="en">
+                        Interaction Designer
+                    </span>
+                    <span class="jp">
+                        インタラクションデザイナー
+                    </span>
+                </div>
+
+                <div class="profile-school">
+                    ArtCenter College of Design<br>
+                    Interaction Design<br>
+                    Tama Art University — Exchange
+                </div>
+
+                <div class="green-line"></div>
+
+                <p class="profile-description en">
+                    Hi! I'm Gloria, the designer behind PICO.
+                    I explore the intersection of technology,
+                    play, and human connection. Through
+                    product design, digital experiences,
+                    and visual storytelling, I hope to make
+                    everyday moments more meaningful,
+                    playful, and imaginative.
+                </p>
+
+                <p class="profile-description jp">
+                    こんにちは！PICOをデザインしたGloriaです。
+                    テクノロジー、遊び、人と人とのつながりを
+                    テーマにデザインを探求しています。
+                    プロダクトやデジタル体験、
+                    ビジュアルストーリーテリングを通して、
+                    日常をより豊かで楽しく、
+                    想像力あふれるものにしたいと考えています。
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Skills -->
+
+        <div class="skills">
+
+    <div class="skill skill-green">
+        <img src="images/skill-interaction.png" alt="">
+        <span class="en">Interaction Design</span>
+        <span class="jp">インタラクションデザイン</span>
+    </div>
+
+    <div class="skill skill-purple">
+        <img src="images/skill-product.png" alt="">
+        <span class="en">Product &amp; UX Design</span>
+        <span class="jp">プロダクト・UXデザイン</span>
+    </div>
+
+    <div class="skill skill-yellow">
+        <img src="images/skill-brand.png" alt="">
+        <span class="en">Brand &amp; Character Design</span>
+        <span class="jp">ブランド・キャラクターデザイン</span>
+    </div>
+
+    <div class="skill skill-blue">
+        <img src="images/skill-coding.png" alt="">
+        <span class="en">Creative Coding</span>
+        <span class="jp">クリエイティブコーディング</span>
+    </div>
+
+</div>
+        <!-- Contact -->
+
+        <div class="contact">
+
+            <a class="contact-link"
+               href="https://www.instagram.com/gloriiia24/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8">
+                    <rect x="3" y="3"
+                          width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1"/>
+                </svg>
+
+                <div>
+                    <div class="contact-label">Designer</div>
+                    <div class="contact-account">@gloriiia24</div>
+                </div>
+
+            </a>
+
+            <a class="contact-link"
+               href="https://www.instagram.com/pico.p1co/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8">
+                    <rect x="3" y="3"
+                          width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1"/>
+                </svg>
+
+                <div>
+                    <div class="contact-label">PICO Official</div>
+                    <div class="contact-account">@pico.p1co</div>
+                </div>
+
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script>
+
+function switchLanguage() {
+
+    const html = document.documentElement;
+    const isJapanese = html.lang === 'ja';
+
+    html.lang = isJapanese ? 'en' : 'ja';
+
+    document.getElementById('language-btn').textContent =
+        isJapanese ? '🌐 EN' : '🌐 JP';
+}
+
+</script>
+
+</body>
+</html>
+

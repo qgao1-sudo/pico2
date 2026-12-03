@@ -1,0 +1,2506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <title>PICO — Little Connections. Big Discoveries.</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;800&family=Fraunces:ital,wght@1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="nav">
+      <a class="logo" href="#top" aria-label="PICO home">
+      <img src="images/pico-logo.png" alt="PICO logo" class="logo-img">
+      </a>
+
+        <ul id="links">
+            <li><a href="#device">The Device</a></li>
+            <li><a href="#world">The World</a></li>
+            <li><a href="#parents">For Parents</a></li>
+            <li><a href="#story">Our Story</a></li>
+        </ul>
+        <div class="language-switcher">
+
+    <button
+        id="language-toggle"
+        class="language-toggle"
+        aria-label="Change language"
+        aria-expanded="false"
+    >
+
+        <svg
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+        >
+            <circle cx="12" cy="12" r="9"/>
+            <ellipse cx="12" cy="12" rx="4" ry="9"/>
+            <path d="M3 12H21"/>
+        </svg>
+
+        <span id="current-language">EN</span>
+
+        <svg
+            width="12"
+            height="12"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+        >
+            <path d="M6 9L12 15L18 9"/>
+        </svg>
+
+    </button>
+
+    <div id="language-dropdown"
+         class="language-dropdown"
+         hidden>
+
+        <button data-lang="en">
+            English
+            <span class="language-check">✓</span>
+        </button>
+
+        <button data-lang="ja">
+            日本語
+            <span class="language-check">✓</span>
+        </button>
+
+    </div>
+
+</div>
+        <a class="btn p get" href="#close">Get PICO</a>
+        <a class="designer-link" href="designer.html">
+    <img src="images/icon-designer.png" alt="">
+    <span class="designer-en">About the Designer</span>
+    <span class="designer-jp">デザイナー紹介</span>
+</a>
+        <button id="menu" aria-expanded="false">Menu</button>
+    </nav>
+
+
+    <!-- Chapter 01: Hero -->
+    <header id="hero">
+<!-- PICO Hero Background Video -->
+
+<div class="hero-video-background">
+
+    <video
+        id="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        poster="images/hero-product.png"
+    >
+        <source
+            src="images/hero-video.mp4"
+            type="video/mp4"
+        >
+    </video>
+
+    <div class="hero-video-overlay"></div>
+
+</div>
+    <div id="top"></div>
+
+    <!-- Decorative shapes -->
+
+    <div class="hero-decoration hero-yellow"></div>
+    <div class="hero-decoration hero-purple"></div>
+
+    <!-- Left: Brand introduction -->
+
+    <div class="hero-content">
+     <svg class="hero-pink-flower"
+     viewBox="0 0 100 100"
+     aria-hidden="true">
+
+    <g fill="#FFA5CF">
+        <ellipse cx="50" cy="29" rx="17" ry="24"/>
+        <ellipse cx="50" cy="29" rx="17" ry="24"
+                 transform="rotate(72 50 50)"/>
+        <ellipse cx="50" cy="29" rx="17" ry="24"
+                 transform="rotate(144 50 50)"/>
+        <ellipse cx="50" cy="29" rx="17" ry="24"
+                 transform="rotate(216 50 50)"/>
+        <ellipse cx="50" cy="29" rx="17" ry="24"
+                 transform="rotate(288 50 50)"/>
+    </g>
+
+    <circle cx="50" cy="50" r="8" fill="#FFD1C1"/>
+
+</svg>
+        <h1>
+            Little<br>
+            Connections.
+            <span class="serif">Big Discoveries.</span>
+        </h1>
+
+        <p class="hero-description">
+            A little companion for curious minds,<br>
+            outdoor adventures, and real-world friendships.
+        </p>
+
+        <div class="hero-actions">
+
+            <a class="btn p" href="#device">
+                Meet PICO
+                <span aria-hidden="true">↗</span>
+            </a>
+
+            <a class="btn" href="#world">
+                <span class="play-icon" aria-hidden="true">▷</span>
+                Explore Their World
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Right: Product and characters -->
+
+    <div class="hero-visual">
+
+        <img
+            src="images/hero-product.png"
+            alt="PICO wooden handheld device with its characters"
+            class="hero-product"
+        >
+
+        <button
+            class="hs"
+            data-d="0"
+            aria-label="Find the hidden ladybug">
+            🐞
+        </button>
+
+    </div>
+
+    <!-- Keep existing JavaScript compatible -->
+
+    <div id="hm" hidden aria-hidden="true"></div>
+
+</header>
+<!-- Organic card shape -->
+
+<svg
+    width="0"
+    height="0"
+    aria-hidden="true"
+    style="position:absolute"
+>
+    <defs>
+        <clipPath
+            id="organic-card"
+            clipPathUnits="objectBoundingBox"
+        >
+            <path d="
+                M .07,.09
+                C .20,-.01 .34,.06 .49,.05
+                C .64,.04 .76,-.03 .89,.03
+                C 1,.08 1,.20 .97,.34
+                C .94,.48 .94,.54 .97,.69
+                C 1,.85 .97,.94 .84,.98
+                C .70,1.02 .54,.94 .42,.95
+                C .29,.95 .17,1.03 .08,.97
+                C -.02,.91 -.01,.78 .02,.65
+                C .06,.49 .03,.38 .02,.25
+                C .01,.18 .03,.13 .07,.09
+                Z
+            "/>
+        </clipPath>
+    </defs>
+</svg>
+<section id="journey" class="journey">
+
+    <div class="journey-grid">
+
+        <!-- 01 Explore Nature -->
+
+        <article class="journey-card explore">
+
+            <div class="journey-top">
+                <span class="journey-num">01</span>
+                <a href="#world" class="journey-arrow">→</a>
+            </div>
+
+            <h3>
+                Explore
+                <span class="serif">Nature</span>
+            </h3>
+
+            <img
+                src="./images/explore-nature.png"
+                alt="Explore Nature"
+                class="journey-illustration"
+            >
+
+        </article>
+
+
+        <!-- 02 Play Together -->
+
+        <article class="journey-card play">
+
+            <div class="journey-top">
+                <span class="journey-num">02</span>
+                <a href="#guide" class="journey-arrow">→</a>
+            </div>
+
+            <h3>
+                Play
+                <span class="serif">Together</span>
+            </h3>
+
+            <img
+                src="./images/play-together.png"
+                alt="Play Together"
+                class="journey-illustration"
+            >
+
+        </article>
+
+
+        <!-- 03 Connect Friends -->
+
+        <article class="journey-card connect">
+
+            <div class="journey-top">
+                <span class="journey-num">03</span>
+                <a href="#friend" class="journey-arrow">→</a>
+            </div>
+
+            <h3>
+                Connect
+                <span class="serif">Friends</span>
+            </h3>
+
+            <img
+                src="./images/connect-friends.png"
+                alt="Connect Friends"
+                class="journey-illustration"
+            >
+
+        </article>
+
+    </div>
+
+</section>
+
+
+    <!-- Chapter 03: The Device -->
+    <section id="device">
+
+        <section id="device" class="device-showcase">
+
+    <!-- Product Introduction -->
+
+    <!-- PICO — Product Design Showcase -->
+
+<div id="pico-design-showcase" class="pds-section">
+
+    <div class="pds-glow"></div>
+
+    <div class="pds-watermark" aria-hidden="true">
+    <span>P</span><span>I</span><span>C</span><span>O</span>
+</div>
+
+    <div class="pds-layout">
+
+        <div class="pds-copy">
+
+            <h2 class="pds-title">
+                A little<br>
+                technology.<br>
+                A lot more<br>
+                <span>nature.</span>
+            </h2>
+
+            <div class="pds-description">
+
+                <p>
+                    Crafted from natural wood, PICO brings
+                    a warmer and more tactile experience
+                    to childhood.
+                </p>
+
+                <p>
+                    Every detail is designed to encourage
+                    curiosity, outdoor adventures, and
+                    real-world connections.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="pds-visual">
+
+            <img
+                class="pds-leaf"
+                src="images/world-leaf-icon.png"
+                alt=""
+            >
+
+            <img
+                class="pds-product"
+                src="images/device-front.png"
+                alt="PICO handheld device"
+            >
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- End Product Design Showcase -->
+
+       
+
+    </div>
+
+
+    <!-- Interactive Product Details -->
+
+    <div class="device-details">
+
+        <div class="device-sticky">
+
+            <img
+                id="device-detail-image"
+                src="images/device-wood.png"
+                alt="PICO product detail"
+            >
+
+            <div class="device-image-caption">
+                DESIGN IN EVERY DETAIL
+            </div>
+
+        </div>
+
+
+        <div class="device-feature-list">
+
+            <article
+                class="device-feature"
+                data-image="images/device-wood.png"
+            >
+
+                <span class="device-feature-number">
+                    01 / MATERIAL
+                </span>
+
+                <h3>Natural Wood<br>Exterior</h3>
+
+                <p class="serif">
+                    Nature, in your hands.
+                </p>
+
+                <p>
+                    A warm, tactile wooden exterior
+                    brings children closer to nature,
+                    even through technology.
+                </p>
+
+            </article>
+
+
+            <article
+                class="device-feature"
+                data-image="images/device-controls.png"
+            >
+
+                <span class="device-feature-number">
+                    02 / INTERACTION
+                </span>
+
+                <h3>Physical<br>Controls</h3>
+
+                <p class="serif">
+                    Less tapping. More doing.
+                </p>
+
+                <p>
+                    Intuitive buttons and tactile controls
+                    encourage meaningful interactions
+                    beyond the touchscreen.
+                </p>
+
+            </article>
+
+
+            <article
+                class="device-feature"
+                data-image="images/device-main-screen.png"
+            >
+
+                <span class="device-feature-number">
+                    03 / DISPLAY
+                </span>
+
+                <h3>Main<br>Screen</h3>
+
+                <p class="serif">
+                    A little window to a bigger world.
+                </p>
+
+                <p>
+                    A playful square display supports
+                    discoveries, adventures and creativity.
+                </p>
+
+            </article>
+
+
+            
+
+
+            <article
+                class="device-feature"
+                data-image="images/device-camera.png"
+            >
+
+                <span class="device-feature-number">
+                    04 / DISCOVERY
+                </span>
+
+                <h3>Camera</h3>
+
+                <p class="serif">
+                    Capture curiosity.
+                </p>
+
+                <p>
+                    Discover insects, plants, textures
+                    and the little wonders of nature.
+                </p>
+
+            </article>
+
+
+            <article
+                class="device-feature"
+                data-image="images/device-connect.png"
+            >
+
+                <span class="device-feature-number">
+                    05 / CONNECTION
+                </span>
+
+                <h3>Touch to<br>Connect</h3>
+
+                <p class="serif">
+                    Friendship begins with a little touch.
+                </p>
+
+                <p>
+                    Bring two PICO devices together
+                    to begin a new friendship and
+                    discover shared adventures.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     INTERACTIVE PICO EXPERIENCE
+     ========================= -->
+
+<section id="experience" class="pico-experience">
+
+    <!-- Section heading -->
+
+    <div class="experience-heading">
+
+        <span class="experience-eyebrow">
+            TRY PICO — THE INTERACTIVE EXPERIENCE
+        </span>
+
+        <h2>
+            Small screen.
+            <span class="serif">Big adventures.</span>
+        </h2>
+
+        <p>
+            Experience the little world inside PICO.
+        </p>
+
+    </div>
+
+
+    <!-- Interactive layout -->
+
+    <div class="experience-layout">
+
+
+        <!-- LEFT: Feature navigation -->
+
+        <div class="experience-menu">
+
+    <span class="experience-menu-label">
+        EXPLORE THE EXPERIENCE
+    </span>
+
+    <button class="experience-tab" data-screen="onboarding">
+        <span class="experience-number">01</span>
+        <span>Onboarding</span>
+        <span class="experience-tab-arrow">↗</span>
+    </button>
+
+    <button class="experience-tab active" data-screen="home">
+        <span class="experience-number">02</span>
+        <span>Home</span>
+        <span class="experience-tab-arrow">↗</span>
+    </button>
+
+    <button class="experience-tab" data-screen="explore">
+        <span class="experience-number">03</span>
+        <span>Explore Nature</span>
+        <span class="experience-tab-arrow">↗</span>
+    </button>
+
+    <button class="experience-tab" data-screen="adventure">
+        <span class="experience-number">04</span>
+        <span>Play Together</span>
+        <span class="experience-tab-arrow">↗</span>
+    </button>
+
+    <button class="experience-tab" data-screen="guardians">
+        <span class="experience-number">05</span>
+        <span>Nature Guardians</span>
+        <span class="experience-tab-arrow">↗</span>
+    </button>
+
+    <button class="experience-tab" data-screen="friends">
+        <span class="experience-number">06</span>
+        <span>Make Friends</span>
+        <span class="experience-tab-arrow">↗</span>
+    </button>
+
+    <button class="experience-tab" data-screen="collection">
+        <span class="experience-number">07</span>
+        <span>My Collection</span>
+        <span class="experience-tab-arrow">↗</span>
+    </button>
+
+    <button class="experience-tab" data-screen="character">
+        <span class="experience-number">08</span>
+        <span>My Character</span>
+        <span class="experience-tab-arrow">↗</span>
+    </button>
+
+</div>
+
+
+        <!-- CENTER: Interactive PICO device -->
+
+        <div class="experience-center">
+
+            <div class="experience-device"
+                 id="experience-device">
+
+                <!-- Original product render -->
+
+                <img
+                    src="images/interactive-device.png"
+                    alt="PICO interactive handheld device"
+                    class="experience-device-image"
+                    id="experience-device-image"
+                >
+
+
+                <!-- Interactive screen -->
+
+                <div class="experience-screen"
+                     id="experience-screen">
+
+                    <img
+                        id="experience-screen-image"
+                        src="images/screen-home.png"
+                        alt="PICO Home Screen"
+                    >
+
+                    <!-- Temporary UI -->
+
+                    <div id="experience-fallback"></div>
+
+                    <!-- Interactive screen hotspots -->
+
+                    <div id="experience-hotspots"></div>
+
+                </div>
+
+
+                <!-- Physical buttons -->
+
+                <button
+                    class="device-hotspot hotspot-explore"
+                    data-action="explore"
+                    aria-label="Explore Nature"
+                    title="Explore Nature">
+                </button>
+
+                <button
+                    class="device-hotspot hotspot-friends"
+                    data-action="friends"
+                    aria-label="Friends"
+                    title="Friends">
+                </button>
+
+                <button
+                    class="device-hotspot hotspot-adventure"
+                    data-action="adventure"
+                    aria-label="Adventure"
+                    title="Adventure">
+                </button>
+
+                <button
+                    class="device-hotspot hotspot-character"
+                    data-action="character"
+                    aria-label="My Character"
+                    title="My Character">
+                </button>
+
+                <button
+                    class="device-hotspot hotspot-home"
+                    data-action="home"
+                    aria-label="Home"
+                    title="Home">
+                </button>
+
+                <button
+                    class="device-hotspot hotspot-camera"
+                    data-action="camera"
+                    aria-label="Camera"
+                    title="Camera">
+                </button>
+
+                <button
+                    class="device-hotspot hotspot-joystick"
+                    data-action="next"
+                    aria-label="Next screen"
+                    title="Joystick">
+                </button>
+
+            </div>
+
+
+            <!-- Demo controls -->
+
+            <div class="experience-controls">
+
+    <button id="experience-prev" aria-label="Previous screen">
+        <svg viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.6"
+             stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 12H4M4 12L10 6M4 12L10 18"/>
+        </svg>
+    </button>
+
+    <span class="experience-nav-divider" aria-hidden="true"></span>
+
+    <button id="experience-home" aria-label="Return home">
+        <svg viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.6"
+             stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10L12 3L21 10"/>
+            <path d="M5 9V21H10V14H14V21H19V9"/>
+        </svg>
+    </button>
+
+    <span class="experience-nav-divider" aria-hidden="true"></span>
+
+    <button id="experience-next" aria-label="Next screen">
+        <svg viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.6"
+             stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 12H20M20 12L14 6M20 12L14 18"/>
+        </svg>
+    </button>
+
+</div>
+
+            <p class="experience-instruction">
+                Click the screen or try the physical buttons.
+            </p>
+
+        </div>
+
+
+        <!-- RIGHT: Dynamic feature description -->
+
+        <div class="experience-description">
+
+            <div id="experience-category"
+                 class="experience-category">
+                01 / HOME
+            </div>
+
+            <h3 id="experience-title">
+                Your little world.
+            </h3>
+
+            <div id="experience-subtitle"
+                 class="serif experience-subtitle">
+                Ready to explore.
+            </div>
+
+            <p id="experience-description-text">
+                A little companion for everyday discoveries,
+                adventures and real-world friendships.
+            </p>
+
+            <button id="experience-try"
+                    class="experience-try">
+
+                Try it yourself ↗
+
+            </button>
+
+            <button id="experience-reset"
+                    class="experience-reset">
+
+                Reset experience
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Bottom label -->
+
+    <div class="experience-footer">
+
+        <span class="experience-live-dot"></span>
+
+        INTERACTIVE PRODUCT DEMO
+
+        <span class="experience-footer-divider"></span>
+
+        MADE FOR CURIOUS MINDS
+
+    </div>
+
+</section>
+    <!-- Chapter 04: The PICO World -->
+    <section id="world">
+
+        <div class="lbl">Chapter 04 — The PICO world</div>
+
+        <h2>
+            The world is your
+            <span class="serif">playground.</span>
+        </h2>
+
+        <svg class="map"
+             viewBox="0 0 800 330"
+             role="group"
+             aria-label="Illustrated map with four regions. The buttons below offer the same content.">
+
+            <image
+    href="images/pico-world-map.png"
+    x="0"
+    y="0"
+    width="800"
+    height="330"
+    preserveAspectRatio="xMidYMid slice"
+/>
+
+            <g class="reg" data-r="0" tabindex="0"
+               role="button" aria-label="Discovery Trail">
+
+                <path d="M0 200 Q100 120 200 190 T210 330 H0Z"
+                      fill="#18BC73"/>
+
+                <text x="60" y="260" font-size="20"
+                      font-weight="700" fill="#111">
+                    Discovery Trail
+                </text>
+
+            </g>
+
+            <g class="reg" data-r="1" tabindex="0"
+               role="button" aria-label="Adventure Forest">
+
+                <path d="M210 40 Q330 0 420 60 T400 200 Q300 230 220 190Z"
+                      fill="#79C5F5"/>
+
+                <text x="250" y="130" font-size="20"
+                      font-weight="700" fill="#111">
+                    Adventure Forest
+                </text>
+
+            </g>
+
+            <g class="reg" data-r="2" tabindex="0"
+               role="button" aria-label="Friendship Garden">
+
+                <path d="M430 190 Q520 110 620 170 T640 300 Q520 320 430 280Z"
+                      fill="#F47FB7"/>
+
+                <text x="470" y="240" font-size="20"
+                      font-weight="700" fill="#272D28">
+                    Friendship Garden
+                </text>
+
+            </g>
+
+            <g class="reg" data-r="3" tabindex="0"
+               role="button" aria-label="Memory Meadow">
+
+                <path d="M620 30 Q760 0 800 70 V250 Q700 270 650 200 T620 30Z"
+                      fill="#FFD43D"/>
+
+                <text x="650" y="140" font-size="20"
+                      font-weight="700" fill="#272D28">
+                    Memory Meadow
+                </text>
+
+            </g>
+
+        </svg>
+
+        <div class="tabs" id="rt" role="tablist"></div>
+        <div class="panel" id="rp"></div>
+
+        <button class="hs" data-d="1"
+                style="margin-top:20px"
+                aria-label="Find the hidden leaf">
+            🍃
+        </button>
+
+    </section>
+
+
+    <!-- Chapter 05: Friendship Spirit -->
+    <section id="friend" style="background:var(--cream)">
+
+        <div class="lbl">
+            Chapter 05 — Friendship Spirit
+        </div>
+
+        <h2>
+            Two friends.
+            <span class="serif">One little world.</span>
+        </h2>
+
+        <p class="friend-intro">
+         Choose two little companions and discover
+         the magic of friendship.
+        </p>
+
+        <div class="stage" id="stage">
+            <div id="ma"></div>
+            <div id="mb"></div>
+            <div id="fused"></div>
+        </div>
+
+        <div style="display:flex;gap:2rem;justify-content:space-around;flex-wrap:wrap">
+
+            <div class="choice" id="ca"
+                 aria-label="Choose first friend"></div>
+
+            <div class="choice" id="cb"
+                 aria-label="Choose second friend"></div>
+
+        </div>
+
+        <div style="text-align:center">
+
+            <label>
+                Bring them together
+
+                <input type="range"
+                       id="slide"
+                       min="0"
+                       max="100"
+                       value="0">
+            </label>
+
+            <button class="btn p" id="conn">Connect</button>
+            <button class="btn" id="reset">Reset</button>
+
+            <h2 id="fm" class="serif"
+                style="font-size:2.4rem;margin-top:2rem;min-height:1.2em">
+            </h2>
+
+            <p style="max-width:50ch;margin:auto" id="fp"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Chapter 06: Adventure Field Guide -->
+    <!-- CHAPTER 06 — ADVENTURE FIELD GUIDE -->
+
+<section id="guide" class="adventure-cinematic">
+
+    <div class="cinematic-heading">
+
+        <span class="lbl">
+            CHAPTER 06 — ADVENTURE FIELD GUIDE
+        </span>
+
+        <h2>
+            Curiosity has no
+            <span class="serif">age limit.</span>
+        </h2>
+
+    </div>
+
+
+    <div class="cinematic-gallery"
+         id="cinematic-gallery">
+
+        <div class="cinematic-track"
+             id="cinematic-track">
+
+
+            <!-- SLIDE 01 -->
+
+            <article class="cinematic-slide">
+
+                <img
+                    src="images/adventure-6-8.png"
+                    alt="Children exploring nature with PICO"
+                    draggable="false"
+                >
+
+                <div class="cinematic-overlay"></div>
+
+                <div class="cinematic-age">
+                    01 / AGES 6–8
+                </div>
+
+                <div class="cinematic-content">
+
+                    <span class="cinematic-feature">
+                        LITTLE BUG DETECTIVE
+                    </span>
+
+                    <h3>
+                        Play &amp;
+                        <span class="serif">
+                            Discover.
+                        </span>
+                    </h3>
+
+                    <p>
+                        Simple observation, imagination,
+                        nature discoveries and playful
+                        challenges.
+                    </p>
+
+                </div>
+
+                <div class="cinematic-index">
+                    01
+                </div>
+
+            </article>
+
+
+            <!-- SLIDE 02 -->
+
+            <article class="cinematic-slide">
+
+                <img
+                    src="images/adventure-9-10.png"
+                    alt="Children exploring together with PICO"
+                    draggable="false"
+                >
+
+                <div class="cinematic-overlay"></div>
+
+                <div class="cinematic-age">
+                    02 / AGES 9–10
+                </div>
+
+                <div class="cinematic-content">
+
+                    <span class="cinematic-feature">
+                        NATURE HIDE &amp; SEEK
+                    </span>
+
+                    <h3>
+                        Explore &amp;
+                        <span class="serif">
+                            Collaborate.
+                        </span>
+                    </h3>
+
+                    <p>
+                        Discover hidden clues, work together
+                        and create shared outdoor adventures.
+                    </p>
+
+                </div>
+
+                <div class="cinematic-index">
+                    02
+                </div>
+
+            </article>
+
+
+            <!-- SLIDE 03 -->
+
+            <article class="cinematic-slide">
+
+                <img
+                    src="images/adventure-11-12.png"
+                    alt="Children creating outdoor adventures"
+                    draggable="false"
+                >
+
+                <div class="cinematic-overlay"></div>
+
+                <div class="cinematic-age">
+                    03 / AGES 11–12
+                </div>
+
+                <div class="cinematic-content">
+
+                    <span class="cinematic-feature">
+                        BUILD A SECRET BASE
+                    </span>
+
+                    <h3>
+                        Challenge &amp;
+                        <span class="serif">
+                            Create.
+                        </span>
+                    </h3>
+
+                    <p>
+                        Design your own adventures,
+                        create new challenges and explore
+                        with greater independence.
+                    </p>
+
+                </div>
+
+                <div class="cinematic-index">
+                    03
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- Navigation arrows -->
+
+        <div class="cinematic-arrows">
+
+            <button
+                id="cinematic-prev"
+                type="button"
+                aria-label="Previous adventure"
+            >
+                ←
+            </button>
+
+            <button
+                id="cinematic-next"
+                type="button"
+                aria-label="Next adventure"
+            >
+                →
+            </button>
+
+        </div>
+
+
+        <!-- Bottom slide navigation -->
+
+        <div class="cinematic-navigation">
+
+            <button
+                class="cinematic-tab active"
+                data-slide="0"
+                type="button"
+            >
+                <span class="cinematic-progress"></span>
+                <span>01 — Ages 6–8</span>
+            </button>
+
+            <button
+                class="cinematic-tab"
+                data-slide="1"
+                type="button"
+            >
+                <span class="cinematic-progress"></span>
+                <span>02 — Ages 9–10</span>
+            </button>
+
+            <button
+                class="cinematic-tab"
+                data-slide="2"
+                type="button"
+            >
+                <span class="cinematic-progress"></span>
+                <span>03 — Ages 11–12</span>
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div class="cinematic-footer">
+
+        <p class="serif">
+            Mixed-age friends can still play together
+            — game difficulty adapts.
+        </p>
+
+        <span>
+            SWIPE TO EXPLORE ↔
+        </span>
+
+    </div>
+
+</section>
+
+
+    <!-- Chapter 07: PICO Studio -->
+    <section id="studio">
+
+        <div class="lbl">Chapter 07 — PICO Studio</div>
+
+        <h2>
+            Little things.
+            <span class="serif">Made yours.</span>
+        </h2>
+
+        <div class="panel">
+
+            <div style="display:grid;place-items:center;gap:1rem">
+
+                <div class="dev" id="pd">
+                    PLACEHOLDER<br>
+                    device preview
+                </div>
+
+                <div class="row" id="brow"
+                     aria-label="Bead arrangement">
+                </div>
+
+            </div>
+
+            <div>
+
+                <div class="lbl">Shell colour</div>
+                <div id="sh"></div>
+
+                <div class="lbl">Strap</div>
+                <div class="tabs" id="st"></div>
+
+                <div class="lbl">
+                    Collectible beads — tap to add (max 6)
+                </div>
+
+                <div id="bd"></div>
+
+                <div class="lbl" style="margin-top:1rem">
+                    Your selection
+                </div>
+
+                <p id="sum"></p>
+
+                <button class="btn" id="rs">Reset</button>
+
+                <p class="lbl">
+                    Concept studio — no prices, no availability.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Chapter 08: For Parents -->
+     <!-- Nature Guardians -->
+<!-- PICO — Nature Guardians NEW -->
+
+<section id="nature-guardians" class="ng-redesign">
+
+    <!-- 01. OUR MISSION -->
+
+    <div class="ngi-mission">
+
+        <div class="ngi-mission-copy">
+
+            <div class="ngi-eyebrow">
+                <img src="images/world-leaf-icon.png" alt="">
+                NATURE GUARDIANS
+            </div>
+
+            <h2>
+                A Better World<br>
+                Begins with <span>Play.</span>
+            </h2>
+
+            <p data-ng-text="intro">
+                Every little discovery can make a big difference.
+                With PICO, children can turn everyday adventures
+                into meaningful contributions to a healthier planet.
+            </p>
+
+            <a class="ngi-primary" href="#ngi-global">
+                Explore Global Missions →
+            </a>
+
+        </div>
+
+        <div class="ngi-mission-photo">
+
+    <video
+        id="ngi-mission-video"
+        class="ngi-mission-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        poster="images/world-mission-kids.jpg"
+    >
+        <source src="images/world-mission-kids.mp4"
+                type="video/mp4">
+    </video>
+
+    <button
+        class="ngi-sound-toggle"
+        id="ngi-sound-toggle"
+        type="button"
+        aria-label="Enable sound"
+        aria-pressed="false"
+    >
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.8"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+            <path d="M11 5L6 9H3v6h3l5 4V5Z"/>
+            <g class="ngi-sound-off">
+                <path d="M16 9l6 6M22 9l-6 6"/>
+            </g>
+            <g class="ngi-sound-on" style="display:none">
+                <path d="M15 8a6 6 0 010 8"/>
+                <path d="M18 5a10 10 0 010 14"/>
+            </g>
+        </svg>
+    </button>
+
+</div>
+
+    </div>
+
+
+    <!-- 02. GLOBAL MISSIONS -->
+
+    <div class="ngi-section" id="ngi-global">
+
+        <div class="ngi-heading">
+
+            <div class="ngi-eyebrow">
+                01 — GLOBAL MISSIONS
+            </div>
+
+           <h2 id="ng-global-title">
+    Different places.<br>
+    One shared <span>planet.</span>
+</h2>
+
+<p id="ng-global-description">
+    Discover different environmental challenges
+    around the world through playful outdoor missions.
+</p>
+
+        </div>
+
+
+        <!-- Country selector -->
+
+        <div class="ng-selector" aria-label="Choose a country">
+
+    <button class="ng-country-button active"
+            data-country="0" aria-pressed="true" type="button">
+        <span>🇯🇵</span>
+        <strong>Japan</strong>
+    </button>
+
+    <button class="ng-country-button"
+            data-country="1" aria-pressed="false" type="button">
+        <span>🇺🇸</span>
+        <strong>United States</strong>
+    </button>
+
+    <button class="ng-country-button"
+            data-country="2" aria-pressed="false" type="button">
+        <span>🇬🇧</span>
+        <strong>United Kingdom</strong>
+    </button>
+
+    <button class="ng-country-button"
+            data-country="3" aria-pressed="false" type="button">
+        <span>🇨🇳</span>
+        <strong>China</strong>
+    </button>
+
+    <button class="ng-country-button"
+            data-country="4" aria-pressed="false" type="button">
+        <span>🇰🇷</span>
+        <strong>South Korea</strong>
+    </button>
+
+    <button class="ng-country-button"
+            data-country="5" aria-pressed="false" type="button">
+        <span>🇫🇷</span>
+        <strong>France</strong>
+    </button>
+
+    <button class="ng-country-button"
+            data-country="6" aria-pressed="false" type="button">
+        <span>🇦🇺</span>
+        <strong>Australia</strong>
+    </button>
+
+    <button class="ng-country-button"
+            data-country="7" aria-pressed="false" type="button">
+        <span>🇨🇦</span>
+        <strong>Canada</strong>
+    </button>
+
+    <button class="ng-country-button"
+            data-country="8" aria-pressed="false" type="button">
+        <span>🇳🇿</span>
+        <strong>New Zealand</strong>
+    </button>
+
+</div>
+
+        <!-- Interactive mission -->
+
+        <div class="ngi-country-card">
+
+            <div class="ng-copy">
+
+                <div class="ng-country-label"
+                     id="ng-country">
+
+                    JAPAN — MISSION 01
+
+                </div>
+
+                <h3 id="ng-mission">
+                    Invasive Species Watch
+                </h3>
+
+                <p id="ng-description"
+                   class="ng-mission-copy">
+
+                    Observe unfamiliar insects and plants,
+                    and help experts monitor local biodiversity.
+
+                </p>
+
+                <div class="ng-actions">
+
+                    <button type="button"
+                            id="ng-next"
+                            class="ng-primary">
+
+                        Next Mission →
+
+                    </button>
+
+                    <button type="button"
+                            id="ng-process-button"
+                            class="ng-secondary"
+                            aria-expanded="true"
+                            aria-controls="ng-process">
+
+                        See the Process
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="ng-visual">
+
+                <div class="ng-image-wrap"
+                     id="ng-image-wrap">
+
+                    <img id="ng-image"
+                         src="images/guardians-japan.png"
+                         alt="PICO environmental mission">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- 03. HOW IT WORKS -->
+     <!-- PICO — AI to Real World Impact -->
+
+<div id="pico-impact-chain">
+
+    <div class="pic-heading">
+
+        <span class="pic-eyebrow">
+            FROM PLAY TO PURPOSE
+        </span>
+
+        <h2>
+            Little discoveries.<br>
+            <span>Real-world change.</span>
+        </h2>
+
+        <p>
+            See how a little moment of curiosity
+            could help protect our planet.
+        </p>
+
+    </div>
+
+    <div class="pic-chain">
+
+        <!-- 01 Discovery -->
+
+        <article class="pic-step pic-green">
+
+            <div class="pic-icon">
+                <img src="images/guardians-step-explore.png" alt="">
+            </div>
+
+            <span class="pic-number">01</span>
+
+            <h3>Play & Discover</h3>
+
+            <p>
+                Capture photos, sounds and
+                observations in nature.
+            </p>
+
+        </article>
+
+        <!-- 02 AI -->
+
+        <article class="pic-step pic-yellow">
+
+            <div class="pic-icon">
+                <img src="images/guardians-step-ai.png" alt="">
+            </div>
+
+            <span class="pic-number">02</span>
+
+            <h3>AI Analysis</h3>
+
+            <p>
+                AI suggests possible species
+                and environmental changes.
+            </p>
+
+        </article>
+
+        <!-- 03 Parent -->
+
+        <article class="pic-step pic-pink">
+
+            <div class="pic-icon">
+                <img src="images/guardians-step-parent.png" alt="">
+            </div>
+
+            <span class="pic-number">03</span>
+
+            <h3>Parent Approval</h3>
+
+            <p>
+                Parents review and approve
+                privacy-protected data sharing.
+            </p>
+
+        </article>
+
+        <!-- 04 Expert -->
+
+        <article class="pic-step pic-purple">
+
+            <div class="pic-icon">
+                <img src="images/guardians-step-review.png" alt="">
+            </div>
+
+            <span class="pic-number">04</span>
+
+            <h3>Expert Review</h3>
+
+            <p>
+                Specialists verify the
+                collected observations.
+            </p>
+
+        </article>
+
+        <!-- 05 Department -->
+
+        <article class="pic-step pic-blue">
+
+            <div class="pic-icon">
+                <img src="images/guardians-step-department.png" alt="">
+            </div>
+
+            <span class="pic-number">05</span>
+
+            <h3>Data Sharing</h3>
+
+            <p>
+                Verified data could reach
+                relevant environmental departments.
+            </p>
+
+        </article>
+
+    </div>
+
+   <div class="pic-data-track" hidden>
+    <div class="pic-data-pulse"></div>
+</div>
+
+<div class="pic-flow-arrow" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="1.8"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+        <path d="M12 4v16M6 14l6 6 6-6"/>
+    </svg>
+</div>
+
+    <!-- Destination -->
+
+    <div class="pic-destination">
+
+        <div class="pic-destination-icon">
+            <img src="images/world-leaf-icon.png" alt="">
+        </div>
+
+        <div class="pic-destination-copy">
+
+            <span class="pic-destination-label"
+                  id="pic-destination-country">
+                JAPAN — POTENTIAL DATA DESTINATION
+            </span>
+
+            <h3 id="pic-destination-title">
+                Biodiversity Monitoring
+            </h3>
+
+            <p id="pic-destination-description">
+                Verified insect and plant observations could
+                support local environmental departments
+                and biodiversity researchers.
+            </p>
+
+        </div>
+
+        <img class="pic-character"
+             src="images/character-green.png"
+             alt="">
+
+    </div>
+
+    <p class="pic-note">
+        Concept proposal · Data sharing requires parental consent,
+        expert verification and institutional partnerships.
+    </p>
+
+</div>
+    <div class="ngi-section ngi-process-section">
+
+        <div class="ngi-heading">
+
+            <div class="ngi-eyebrow">
+                02 — HOW IT WORKS
+            </div>
+
+            <h2>
+                From little discoveries<br>
+                to <span>real change.</span>
+            </h2>
+
+            <p>
+                From a child's first discovery to meaningful
+                environmental research.
+            </p>
+
+        </div>
+
+        <div id="ng-process" class="ng-process open">
+
+            <div class="ng-process-inner">
+
+                <div class="ng-steps">
+
+                    <!-- Step 01 -->
+
+                    <div class="ng-step">
+
+                        <div class="ngi-step-image ngi-green">
+
+                            <img src="images/guardians-step-explore.png"
+                                 alt="">
+
+                        </div>
+
+                        <span>01</span>
+
+                        <h4 data-ng-text="step1">
+                            Play & Discover
+                        </h4>
+
+                        <p data-ng-text="desc1">
+                            Explore nature, take photos
+                            and record discoveries with PICO.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Step 02 -->
+
+                    <div class="ng-step">
+
+                        <div class="ngi-step-image ngi-yellow">
+
+                            <img src="images/guardians-step-ai.png"
+                                 alt="">
+
+                        </div>
+
+                        <span>02</span>
+
+                        <h4 data-ng-text="step2">
+                            AI Identification
+                        </h4>
+
+                        <p data-ng-text="desc2">
+                            AI suggests possible species
+                            and environmental changes.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Step 03 -->
+
+                    <div class="ng-step">
+
+                        <div class="ngi-step-image ngi-pink">
+
+                            <img src="images/guardians-step-parent.png"
+                                 alt="">
+
+                        </div>
+
+                        <span>03</span>
+
+                        <h4 data-ng-text="step3">
+                            Parental Approval
+                        </h4>
+
+                        <p data-ng-text="desc3">
+                            Parents review discoveries and
+                            approve what can be shared.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Step 04 -->
+
+                    <div class="ng-step">
+
+                        <div class="ngi-step-image ngi-purple">
+
+                            <img src="images/guardians-step-review.png"
+                                 alt="">
+
+                        </div>
+
+                        <span>04</span>
+
+                        <h4 data-ng-text="step4">
+                            Expert Verification
+                        </h4>
+
+                        <p data-ng-text="desc4">
+                            Specialists review observations
+                            and verify the information.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Step 05 -->
+
+                    <div class="ng-step">
+
+                        <div class="ngi-step-image ngi-blue">
+
+                            <img src="images/guardians-step-department.png"
+                                 alt="">
+
+                        </div>
+
+                        <span>05</span>
+
+                        <h4 data-ng-text="step5">
+                            Real-World Impact
+                        </h4>
+
+                        <p id="ng-department">
+                            Verified findings could support
+                            environmental organizations
+                            and research institutions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <p class="ng-concept-note"
+                   data-ng-text="note">
+
+                    Concept proposal — data sharing requires
+                    parental consent, privacy protection
+                    and institutional partnerships.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- 04. MY LITTLE IMPACT -->
+
+    <div class="ngi-section ngi-impact-section">
+
+        <div class="ngi-impact-copy">
+
+            <div class="ngi-eyebrow">
+                03 — MY LITTLE IMPACT
+            </div>
+
+            <h2>
+                Look what<br>
+                <span>you've done!</span>
+            </h2>
+
+            <p>
+                Every discovery matters. Children can see
+                how their curiosity and everyday actions
+                could help make the world a little better.
+            </p>
+
+            <img class="ngi-impact-character"
+                 src="images/character-yellow.png"
+                 alt="PICO companion">
+
+        </div>
+
+
+        <div class="ngi-impact-dashboard">
+
+            <div class="ngi-dashboard-label">
+                MY LITTLE IMPACT
+            </div>
+
+            <h3>Little actions. Big differences.</h3>
+
+            <div class="ngi-stats">
+
+                <div class="ngi-stat ngi-green">
+
+                    <img src="images/world-leaf-icon.png" alt="">
+
+                    <strong>24</strong>
+
+                    <p>Nature<br>Discoveries</p>
+
+                </div>
+
+                <div class="ngi-stat ngi-yellow">
+
+                    <img src="images/character-yellow.png" alt="">
+
+                    <strong>8</strong>
+
+                    <p>Verified<br>Observations</p>
+
+                </div>
+
+                <div class="ngi-stat ngi-purple">
+
+                    <img src="images/character-purple.png" alt="">
+
+                    <strong>3</strong>
+
+                    <p>Guardian<br>Missions</p>
+
+                </div>
+
+            </div>
+
+            <p class="ngi-dashboard-message">
+                You're making the world a little better,
+                one adventure at a time.
+            </p>
+
+            <small class="ngi-demo-note">
+                Illustrative data · Concept preview
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <!-- 05. ONE PLANET -->
+
+    <div class="ngi-section ngi-planet">
+
+        <div class="ngi-heading">
+
+            <div class="ngi-eyebrow">
+                04 — LITTLE GUARDIANS, ONE PLANET
+            </div>
+
+            <h2>
+                Small discoveries.<br>
+                <span>Shared by many.</span>
+            </h2>
+
+            <p>
+                Children from different countries can make
+                meaningful contributions to the same planet,
+                even if they have never met.
+            </p>
+
+        </div>
+
+        <img class="ngi-planet-image"
+     src="images/guardians-world.png"
+     alt="PICO companions around the Earth">
+
+        <h3>
+            A better world for all.
+        </h3>
+
+        <div class="ngi-planet-friends">
+
+            <img src="images/character-green.png" alt="">
+            <img src="images/character-purple.png" alt="">
+            <img src="images/character-yellow.png" alt="">
+
+        </div>
+
+    </div>
+
+</section>
+    <section id="parents">
+
+<!-- ======================================
+     PICO — PARENT APP FLUID SHOWCASE
+     ====================================== -->
+
+<div class="paf" id="pico-parent-fluid">
+
+    <!-- Top information -->
+
+    <div class="paf-top">
+
+        <span>PICO® — PARENT APP</span>
+
+        <span>DESIGNED BY QIANHUI GAO</span>
+
+    </div>
+
+
+    <!-- Interactive stage -->
+
+    <div class="paf-stage"
+         id="paf-stage"
+         tabindex="0"
+         aria-label="Swipe to explore PICO Parent App">
+
+
+        <!-- Background typography -->
+
+        <div class="paf-background-word"
+             id="paf-background-word"
+             aria-hidden="true">
+
+            PARENT
+
+        </div>
+
+
+        <!-- Introduction -->
+
+        <div class="paf-intro" id="paf-intro">
+
+            <img
+                class="paf-logo"
+                src="images/parent-logo.png"
+                alt="PICO Parent App"
+                draggable="false"
+            >
+
+            <div class="paf-label">
+
+                MEET PICO PARENT
+
+            </div>
+
+            <h2 class="paf-title">
+
+                Their adventure.<br>
+
+                Your peace<br>
+
+                of mind.
+
+            </h2>
+
+            <p class="paf-description">
+
+                A little closer to their world,
+                while giving them room to grow.
+
+            </p>
+             <div class="paf-actions">
+
+    <a class="paf-action primary"
+       href="#paf-stage">
+
+        Explore the Parent App ↗
+
+    </a>
+
+    <button class="paf-action secondary"
+            type="button"
+            onclick="document.getElementById('paf-stage').focus()">
+
+        ▷ See How It Works
+
+    </button>
+
+</div>
+
+<p class="paf-intro-detail" style="display: none !important;">
+    A thoughtful companion for parents
+    to support outdoor adventures,
+    real-world friendships and
+    everyday discoveries.
+</p>
+            <div class="paf-credit">
+
+
+                DESIGN BY QIANHUI GAO
+
+            </div>
+
+        </div>
+
+
+        <!-- All phones generated by JavaScript -->
+
+        <div class="paf-phone-track"
+             id="paf-phone-track">
+
+        </div>
+
+    </div>
+
+
+    <!-- Dynamic page information -->
+
+    <div class="paf-information">
+
+        <div class="paf-information-copy">
+
+            <span class="paf-label"
+                  id="paf-page-label">
+
+                INTRODUCTION
+
+            </span>
+
+            <h3 id="paf-page-title">
+
+                PICO Parent App
+
+            </h3>
+
+            <p id="paf-page-description">
+
+                Designed for childhood.
+                Made for parents.
+
+            </p>
+
+        </div>
+
+        <div class="paf-swipe-hint">
+    <div class="paf-swipe-pill">
+
+        <span class="paf-arrow-left">←</span>
+
+        <span class="paf-swipe-en">
+            Drag to explore
+        </span>
+
+        <span class="paf-swipe-jp">
+            左右にスワイプ
+        </span>
+
+        <span class="paf-arrow-right">→</span>
+
+    </div>
+</div>
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <div class="paf-footer">
+
+        <span>DESIGNED FOR CHILDHOOD.</span>
+
+        <span id="paf-page-number">
+
+            INTRO / 14 SCREENS
+
+        </span>
+
+    </div>
+
+</div>
+
+<!-- END PICO PARENT APP SHOWCASE -->
+
+
+        <div class="lbl">Chapter 08 — For parents</div>
+
+        <h2>
+            Their adventure.
+            <span class="serif">Your peace of mind.</span>
+        </h2>
+
+        <p style="max-width:44ch">
+            Stay connected to their world while giving
+            them the freedom to explore it.
+        </p>
+
+        <div class="panel" style="margin-top:4vh">
+
+            <div class="phone" id="ph"></div>
+
+            <div>
+
+                <div class="tabs" id="pt" role="tablist"></div>
+
+                <p id="pd2"></p>
+
+                <p class="lbl">
+                    Placeholder UI — replace with your Parent App screenshots.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+   <!-- Chapter 09: The Making of PICO -->
+
+<section id="material" class="pico-making">
+
+    <div class="pm-heading">
+
+        <span class="pm-eyebrow">
+            CHAPTER 09 — BEHIND THE DESIGN
+        </span>
+
+        <h2>
+            How PICO <span>came to life.</span>
+        </h2>
+
+        <p>
+            One little idea. A whole world of possibilities.
+        </p>
+
+    </div>
+
+    <div class="pm-tabs">
+
+    <button class="pm-tab active" data-making="research">
+        <img class="pm-custom-icon" src="images/making-icon-research.png" alt="">
+        <small>01</small>
+        Research
+    </button>
+
+    <button class="pm-tab" data-making="product">
+        <img class="pm-custom-icon" src="images/making-icon-product.png" alt="">
+        <small>02</small>
+        Product Design
+    </button>
+
+    <button class="pm-tab" data-making="ui">
+        <img class="pm-custom-icon" src="images/making-icon-ui.png" alt="">
+        <small>03</small>
+        UI / UX
+    </button>
+
+    <button class="pm-tab" data-making="brand">
+        <img class="pm-custom-icon" src="images/making-icon-brand.png" alt="">
+        <small>04</small>
+        Brand & IP
+    </button>
+
+    <button class="pm-tab" data-making="film">
+        <img class="pm-custom-icon" src="images/making-icon-film.png" alt="">
+        <small>05</small>
+        Brand Film
+    </button>
+
+    <button class="pm-tab" data-making="website">
+        <img class="pm-custom-icon" src="images/making-icon-website.png" alt="">
+        <small>06</small>
+        Website
+    </button>
+
+</div>
+
+    <div class="pm-content">
+
+        <div class="pm-intro">
+
+            <span id="pm-category">
+                01 — RESEARCH & CONCEPT
+            </span>
+
+            <h3 id="pm-title">
+                It started with curiosity.
+            </h3>
+
+            <p id="pm-description">
+                Exploring the relationship between
+                childhood, nature, technology,
+                and real-world friendships.
+            </p>
+
+            <div id="pm-tools" class="pm-tools">
+                <span>Field Research</span>
+                <span>ChatGPT</span>
+            </div>
+
+        </div>
+
+        <div class="pm-gallery">
+
+            <div class="pm-image-card">
+
+              <div class="pm-image-frame" id="pm-before-frame">
+    <img id="pm-image-before"
+         alt="Design exploration"
+         hidden>
+    <span>PROCESS IMAGE</span>
+    <div id="pm-process-grid" hidden></div>
+</div>
+
+                <h4 id="pm-before-label">
+                    Research & Exploration
+                </h4>
+
+            </div>
+
+            <div class="pm-image-card">
+
+                <div class="pm-image-frame">
+                    <img id="pm-image-after"
+                         alt="Design outcome"
+                         hidden>
+                    <span>OUTCOME IMAGE</span>
+                </div>
+
+                <h4 id="pm-after-label">
+                    Design Direction
+                </h4>
+
+            </div>
+
+        </div>
+
+        <div class="pm-workflow" id="pm-workflow">
+
+            <span>Observation</span>
+            <b>→</b>
+            <span>Research</span>
+            <b>→</b>
+            <span>Ideation</span>
+            <b>→</b>
+            <span>Concept</span>
+
+        </div>
+
+    </div>
+
+    <div class="pm-ending">
+
+    <img
+        class="pm-ending-character"
+        src="images/character-green.png"
+        alt="PICO"
+    >
+
+    <h3>
+        <span class="pm-ending-first">
+            Made with curiosity.
+            <i class="pm-ending-spark"></i>
+        </span>
+        <br>
+        Designed with
+        <span class="pm-ending-underline">
+            purpose.
+        </span>
+    </h3>
+
+    <p>DESIGNED BY QIANHUI GAO</p>
+
+    <div class="pm-ending-wave"></div>
+
+</div>
+
+    <button class="hs" data-d="2"
+            aria-label="Find the hidden acorn">
+        🌰
+    </button>
+
+</section>
+
+
+    <!-- Closing Section -->
+    <section id="close" class="pico-closing">
+
+    <div class="closing-landscape"
+         aria-hidden="true"></div>
+
+    <div class="closing-tree"
+         aria-hidden="true"></div>
+
+    <div class="closing-cloud cloud-left"
+         aria-hidden="true"></div>
+
+    <div class="closing-cloud cloud-right"
+         aria-hidden="true"></div>
+
+    <div class="closing-content">
+
+        <h1 class="closing-title">
+            The best things happen
+            <span class="serif">
+                off-screen.
+            </span>
+        </h1>
+
+        <p class="closing-description">
+            A little more curiosity.<br>
+            A little more adventure.<br>
+            A little more connection.
+        </p>
+
+        <div class="closing-actions">
+
+            <button class="btn p" id="int">
+                Meet Your PICO
+                <span aria-hidden="true">→</span>
+            </button>
+
+            <a class="btn" href="#story">
+                <span aria-hidden="true">▷</span>
+                Discover Our Story
+            </a>
+
+        </div>
+
+        <p id="intm" role="status" class="lbl"></p>
+
+    </div>
+
+    <div class="closing-visual">
+
+        <img
+            src="images/closing-product.png"
+            alt="PICO and its little companions"
+            class="closing-product"
+        >
+
+    </div>
+
+</section>
+
+    <!-- FAQ -->
+    <section class="faq">
+
+        <div class="lbl">FAQ</div>
+
+        <h2 style="margin-bottom:2rem">Questions</h2>
+
+        <div id="faq"></div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="grid">
+
+            <div style="grid-column:span 6">
+
+                <b>PICO</b>
+
+                <p class="serif">
+                    Little Connections. Big Discoveries.
+                </p>
+
+            </div>
+
+            <ul style="grid-column:span 3">
+
+                <li class="lbl">Explore</li>
+                <li><a href="#device">The Device</a></li>
+                <li><a href="#experience">Try PICO</a></li>
+                <li><a href="#world">The World</a></li>
+                <li><a href="#parents">For Parents</a></li>
+                <li><a href="#story">Our Story</a></li>
+
+            </ul>
+
+            <ul style="grid-column:span 3">
+
+                <li class="lbl">Support</li>
+                <li><a href="#faq">Getting Started</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#close">Contact</a></li>
+                <li><a href="#parents">Privacy &amp; Safety</a></li>
+
+            </ul>
+           <ul class="pico-footer-social">
+
+    <li class="lbl">Follow Us</li>
+
+    <li>
+        <a href="https://www.instagram.com/pico.p1co/"
+           target="_blank" rel="noopener noreferrer">
+            <span class="social-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+                </svg>
+                PICO Official
+            </span>
+            <strong>@pico.p1co</strong>
+        </a>
+    </li>
+
+    <li>
+        <a href="https://www.instagram.com/gloriiia24/"
+           target="_blank" rel="noopener noreferrer">
+            <span class="social-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+                </svg>
+                Designer
+            </span>
+            <strong>@gloriiia24</strong>
+        </a>
+    </li>
+
+</ul>
+        </div>
+
+       <div class="big footer-logo-wrap">
+    <img src="images/pico-logo.png" alt="PICO logo" class="footer-logo">
+</div>
+
+<div class="pico-footer-copyright">
+    © 2026 PICO · Designed by Qianhui Gao
+</div>
+
+    </footer>
+
+
+    <!-- Discovery Passport -->
+    <div id="pass">
+
+        <div id="pbox" hidden>
+
+            <b>Discovery Passport</b>
+
+            <p id="pl" style="font-size:.9rem"></p>
+
+        </div>
+
+        <button id="pb" aria-expanded="false">
+            Passport <span id="pc">0/3</span>
+        </button>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
